@@ -34,3 +34,5 @@
 ## Automated checks
 
 `npm run typecheck`, `npm run lint`, `npm test`, and `npm run build` passed after the release changes. Four automated tests passed.
+
+The release dependency update moved TanStack Start to a patched version and Vite to 8.4.5. `npm audit --omit=dev` reported zero vulnerabilities after the update.
